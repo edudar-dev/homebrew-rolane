@@ -1,28 +1,28 @@
 class Rolane < Formula
   desc "Scoped SDLC role identities (GitHub Apps) for agents"
   homepage "https://rolane.edudar.dev"
-  version "0.2.0"
+  version "0.3.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/edudar-dev/rolane/releases/download/v0.2.0/rolane-0.2.0-macos-arm64.tar.gz"
-      sha256 "83d3eae327f1d6aca1651ea05377d82aa45ba7c679c6678993f1123b5994bddc"
+      url "https://github.com/edudar-dev/rolane/releases/download/v0.3.0/rolane-0.3.0-macos-arm64.tar.gz"
+      sha256 "33c2b716733a4f5a3c52b8068e5ce82cbf69d97c7bd0f47e668d2fe691b4435a"
     end
     on_intel do
-      url "https://github.com/edudar-dev/rolane/releases/download/v0.2.0/rolane-0.2.0-macos-x64.tar.gz"
-      sha256 "862c0fbbbb8c6def47fd12eb00eaaa54e0053df0a062b4c8d59405428092bfb1"
+      url "https://github.com/edudar-dev/rolane/releases/download/v0.3.0/rolane-0.3.0-macos-x64.tar.gz"
+      sha256 "8c9d5f3acc736a4e471b5ea09a948c4b2bafa786523a0483bda0cbfb454f74d3"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/edudar-dev/rolane/releases/download/v0.2.0/rolane-0.2.0-linux-arm64.tar.gz"
-      sha256 "7c317478007913fed39bca97b398bf6cf534d0db83ead8ec152aeefab01c8d0c"
+      url "https://github.com/edudar-dev/rolane/releases/download/v0.3.0/rolane-0.3.0-linux-arm64.tar.gz"
+      sha256 "cd64a563695a2081d59be0d8b1491ee516939ce89b44035ad0c92a3900c3dff7"
     end
     on_intel do
-      url "https://github.com/edudar-dev/rolane/releases/download/v0.2.0/rolane-0.2.0-linux-x64.tar.gz"
-      sha256 "386c61ad7f7497caa73828ad54035f84240cc0c8920be8cbff4e549f887a5de4"
+      url "https://github.com/edudar-dev/rolane/releases/download/v0.3.0/rolane-0.3.0-linux-x64.tar.gz"
+      sha256 "9cddc811af7b8a1c8ec26d1d27ee90733fdefbda51a58c6a01ff639731c8c68a"
     end
   end
 
